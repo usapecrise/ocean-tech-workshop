@@ -1,77 +1,106 @@
-<header style="position:relative;">
+<header id="page-top">
 
-  <!-- NAVBAR -->
-  <nav class="navbar navbar-default navbar-default-color navbar-fixed-top">
+  <!-- ==================================================
+       NAVIGATION BAR
+       ================================================== -->
+
+  <nav class="navbar navbar-default navbar-fixed-top workshop-navbar">
+
     <div class="container">
 
-      <div class="navbar-header page-scroll">
+      <div class="navbar-header">
+
+        <!-- Mobile navigation toggle -->
 
         <button type="button"
-                class="navbar-toggle"
+                class="navbar-toggle collapsed"
                 data-toggle="collapse"
                 data-target="#bs-example-navbar-collapse-1"
+                aria-expanded="false"
+                aria-controls="bs-example-navbar-collapse-1"
                 aria-label="Toggle navigation">
+
           <span class="icon-bar"></span>
           <span class="icon-bar"></span>
           <span class="icon-bar"></span>
+
         </button>
 
-        <a class="navbar-brand page-scroll"
-           href="{{ '/' | relative_url }}"
-           style="visibility:hidden; width:150px;">
-          placeholder
+        <!-- Official logos -->
+
+        <a class="navbar-brand page-scroll" href="#page-top">
+
+          <img
+            src="{{ '/css/2016_style/img/event-logo.png' | relative_url }}"
+            alt="APEC and U.S. Department of State"
+          >
+
         </a>
 
       </div>
+
+      <!-- Navigation links -->
 
       <div class="collapse navbar-collapse"
            id="bs-example-navbar-collapse-1">
 
         <ul class="nav navbar-nav navbar-right">
-          <li><a class="page-scroll" href="#intro">About</a></li>
-          <li><a class="page-scroll" href="#register">Register</a></li>
-          <li><a class="page-scroll" href="#contact">Contact</a></li>
+
+          <li>
+            <a class="page-scroll" href="#intro">About</a>
+          </li>
+
+          <li>
+            <a class="page-scroll" href="#register">Register</a>
+          </li>
+
+          <li>
+            <a class="page-scroll" href="#contact">Contact</a>
+          </li>
+
         </ul>
 
       </div>
 
     </div>
+
   </nav>
 
-  <!-- EVENT LOGOS -->
-  <div class="hero-logo">
 
-    <img
-      src="{{ '/css/2016_style/img/event-logo.png' | relative_url }}"
-      alt="Event Logos"
-    >
+  <!-- ==================================================
+       HERO CONTENT
+       ================================================== -->
 
-  </div>
-
-  <!-- HERO CONTENT -->
   <div class="container">
 
     <div class="intro-text modern-hero">
 
-      <!-- EVENT IDENTIFIER -->
+      <!-- Event identifier -->
+
       <div class="hero-eyebrow">
         APEC SOM1 &nbsp;·&nbsp; Viet Nam 2027
       </div>
 
-      <!-- WORKSHOP TITLE -->
+
+      <!-- Official workshop title -->
+
       <h1 class="hero-title">
-      Turning the Tide:
-      <span>Technology Solutions for</span>
-      <span>Ocean Challenges</span>
-    </h1>
+        Turning the Tide:
+        <span>Technology Solutions for</span>
+        <span>Ocean Challenges</span>
+      </h1>
 
-      <!-- TAGLINE -->
+
+      <!-- Workshop tagline -->
+
       <p class="hero-tagline">
-      Advancing Maritime Security, Ocean Sustainability,
-      and Economic Growth
-    </p>
+        Advancing Maritime Security, Ocean Sustainability,
+        and Economic Growth
+      </p>
 
-      <!-- EVENT DETAILS -->
+
+      <!-- Workshop date and location -->
+
       <div class="hero-details">
 
         <span>
@@ -86,19 +115,25 @@
 
       </div>
 
-      <!-- ACTION BUTTONS -->
+
+      <!-- Action buttons -->
+
       <div class="hero-actions">
 
         <a href="#register"
            class="page-scroll hero-button hero-button-primary">
+
           Register
           <i class="fa fa-arrow-right" aria-hidden="true"></i>
+
         </a>
 
         <a href="#intro"
            class="page-scroll hero-button hero-button-secondary">
+
           View Details
           <i class="fa fa-arrow-right" aria-hidden="true"></i>
+
         </a>
 
       </div>
