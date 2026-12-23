@@ -2351,3 +2351,102 @@ section.workshop-contact {
     }
 
 }
+
+/* ==================================================
+   MODERN NAVIGATION
+   ================================================== */
+
+.navbar-default {
+    background-color: transparent;
+    border: none;
+    padding: 22px 0;
+    transition: background-color 0.3s ease,
+                padding 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Navigation links */
+
+.navbar-default .navbar-nav > li > a {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.2px;
+    text-transform: none;
+    color: #FFFFFF;
+    padding: 12px 18px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+/* Hover state */
+
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > li > a:focus {
+    color: #FFFFFF;
+    background-color: rgba(255,255,255,0.12);
+}
+
+/* Navigation when scrolling */
+
+.navbar-default.navbar-shrink {
+    background-color: #0A2240;
+    padding: 8px 0;
+    box-shadow: 0 3px 15px rgba(10,34,64,0.15);
+}
+
+/* Active section */
+
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus {
+    color: #FFFFFF;
+    background-color: rgba(255,255,255,0.14);
+    border-radius: 6px;
+}
+
+/* Mobile navigation button */
+
+.navbar-default .navbar-toggle {
+    background-color: transparent;
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 6px;
+}
+
+.navbar-default .navbar-toggle .icon-bar {
+    background-color: #FFFFFF;
+}
+
+.navbar-default .navbar-toggle:hover,
+.navbar-default .navbar-toggle:focus {
+    background-color: rgba(255,255,255,0.12);
+}
+
+/* Anchor scrolling offsets */
+
+#intro,
+#register,
+#contact {
+    scroll-margin-top: 75px;
+}
+
+/* Mobile navigation */
+
+@media (max-width: 767px) {
+
+    .navbar-default {
+        background-color: #0A2240;
+        padding: 5px 0;
+    }
+
+    .navbar-default .navbar-collapse {
+        border-color: rgba(255,255,255,0.15);
+        box-shadow: none;
+    }
+
+    .navbar-default .navbar-nav > li > a {
+        padding: 12px 18px;
+        margin: 3px 8px;
+    }
+
+}
