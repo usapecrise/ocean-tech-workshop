@@ -1534,3 +1534,218 @@ section {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==================================================
+   MODERN APEC WORKSHOP DESIGN SYSTEM
+   ================================================== */
+
+:root {
+    --navy: #0A2240;
+    --ocean-blue: #355F7C;
+    --teal: #247C8C;
+    --background: #F4F7FA;
+    --surface: #FFFFFF;
+    --border: #DCE5ED;
+    --text: #243B53;
+    --muted: #64748B;
+    --radius: 12px;
+}
+
+/* TYPOGRAPHY */
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: var(--text);
+    background: var(--surface);
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', Arial, sans-serif;
+    color: var(--navy);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    text-transform: none;
+}
+
+p {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+strong {
+    font-weight: 600;
+}
+
+a {
+    color: var(--ocean-blue);
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--teal);
+}
+
+/* SECTION HEADINGS */
+
+section h2.section-heading {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    text-transform: none;
+    color: var(--navy);
+    margin-top: 0;
+    margin-bottom: 32px;
+}
+
+/* NAVIGATION */
+
+.navbar-default .nav li a {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+/* HERO TYPOGRAPHY */
+
+header .intro-text .intro-heading {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: clamp(32px, 4vw, 54px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+    text-transform: none;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+
+header .intro-text .intro-lead-in {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: clamp(17px, 2vw, 22px);
+    font-weight: 400;
+    font-style: normal;
+    line-height: 1.5;
+    color: #FFFFFF;
+}
+
+/* BUTTONS */
+
+.btn,
+.btn-primary,
+.btn-secondary,
+.btn-xl {
+    font-family: 'Inter', Arial, sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    letter-spacing: 0;
+    text-transform: none;
+    border-radius: 8px;
+    transition: background-color 0.2s ease,
+                box-shadow 0.2s ease,
+                transform 0.2s ease;
+}
+
+.btn-primary {
+    background-color: var(--ocean-blue);
+    border-color: var(--ocean-blue);
+    color: #FFFFFF;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--navy);
+    border-color: var(--navy);
+    color: #FFFFFF;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--teal);
+    outline-offset: 4px;
+}
+
+/* EVENT INFORMATION CARDS */
+
+.info-card {
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: none;
+}
+
+.info-label,
+.about-label {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.info-value {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+/* THEME TAGS */
+
+.tag-pill {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    background: #EDF4F7;
+    color: var(--ocean-blue);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+/* FORM ELEMENTS */
+
+input,
+select,
+textarea,
+label {
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+/* FOOTER */
+
+footer {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+    section h2.section-heading {
+        font-size: 28px;
+    }
+
+    header .intro-text .intro-heading {
+        font-size: 32px;
+        line-height: 1.2;
+        letter-spacing: -0.8px;
+    }
+
+    header .intro-text .intro-lead-in {
+        font-size: 17px;
+    }
+
+    body,
+    p {
+        font-size: 15px;
+    }
+
+}
