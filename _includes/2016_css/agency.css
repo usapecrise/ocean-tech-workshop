@@ -2609,3 +2609,214 @@ section#contact.workshop-contact {
     }
 
 }
+
+/* ==================================================
+   REFINED REGISTRATION SECTION
+   ================================================== */
+
+section.workshop-registration {
+    background: #F4F7FA;
+    padding: 75px 0;
+}
+
+/* Main registration card */
+
+.registration-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    border: 1px solid #DCE5ED;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(10,34,64,0.04);
+}
+
+/* Participation information */
+
+.registration-information {
+    padding: 36px;
+    text-align: left;
+}
+
+.registration-information h3,
+.registration-placeholder h3 {
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-transform: none;
+    color: #0A2240;
+    margin: 0 0 18px;
+}
+
+.registration-information > p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #475569;
+    margin-bottom: 28px;
+}
+
+/* Nomination deadline */
+
+.nomination-deadline {
+    background: #EDF5F6;
+    border-left: 4px solid #247C8C;
+    border-radius: 8px;
+    padding: 22px;
+    margin-bottom: 25px;
+}
+
+.nomination-label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #247C8C;
+    margin-bottom: 8px;
+}
+
+.nomination-date {
+    font-size: 25px;
+    font-weight: 700;
+    color: #0A2240;
+}
+
+/* Participation help */
+
+.registration-help {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #64748B;
+}
+
+.registration-help > i {
+    color: #247C8C;
+    font-size: 16px;
+    margin-top: 4px;
+}
+
+.registration-help p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.registration-help a {
+    color: #355F7C;
+    font-weight: 600;
+}
+
+/* Registration form area */
+
+.registration-form-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    background: #F8FAFC;
+    border-left: 1px solid #DCE5ED;
+    padding: 36px;
+}
+
+.registration-placeholder {
+    text-align: center;
+    max-width: 320px;
+}
+
+/* Registration icon */
+
+.registration-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 20px;
+    background: #E5EEF4;
+    color: #355F7C;
+    border-radius: 50%;
+    font-size: 25px;
+}
+
+/* Coming soon badge */
+
+.registration-status {
+    display: inline-block;
+    background: #E5EEF4;
+    color: #355F7C;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 6px 13px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+}
+
+.registration-placeholder p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #64748B;
+    margin-bottom: 22px;
+}
+
+/* Contact button */
+
+.registration-contact-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 12px 22px;
+    background: #355F7C;
+    border: 1px solid #355F7C;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.registration-contact-button:hover,
+.registration-contact-button:focus {
+    background: #0A2240;
+    border-color: #0A2240;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+    section.workshop-registration {
+        padding: 50px 0;
+    }
+
+    .registration-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .registration-information,
+    .registration-form-area {
+        padding: 25px;
+    }
+
+    .registration-form-area {
+        border-left: none;
+        border-top: 1px solid #DCE5ED;
+        padding-top: 35px;
+        padding-bottom: 35px;
+    }
+
+    .registration-information h3,
+    .registration-placeholder h3 {
+        font-size: 21px;
+    }
+
+}
