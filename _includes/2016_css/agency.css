@@ -3082,13 +3082,6 @@ header::before {
         background: #0A2240;
     }
 
-    .workshop-navbar .navbar-collapse.collapse {
-        display: none !important;
-    }
-
-    .workshop-navbar .navbar-collapse.collapse.in {
-        display: block !important;
-    }
 
     .workshop-navbar .navbar-nav {
         margin: 8px 0;
