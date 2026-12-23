@@ -2530,3 +2530,82 @@ footer.workshop-footer {
     }
 
 }
+
+/* ==================================================
+   FINAL VISUAL REFINEMENTS
+   ================================================== */
+
+/* Hero typography */
+
+.hero-title {
+    font-size: clamp(32px, 4vw, 50px);
+    font-weight: 600;
+    letter-spacing: -1.2px;
+    line-height: 1.18;
+    max-width: 900px;
+}
+
+.hero-tagline {
+    max-width: 850px;
+}
+
+.hero-break {
+    display: none;
+}
+
+/* Slightly lighter photograph overlay */
+
+header::before {
+    background: rgba(5, 20, 38, 0.38);
+}
+
+/* Keep navigation above all page content */
+
+.navbar-fixed-top {
+    z-index: 9999 !important;
+}
+
+.navbar-default.navbar-shrink {
+    background-color: #0A2240 !important;
+}
+
+.navbar-default.navbar-shrink .navbar-nav > li > a {
+    color: #FFFFFF !important;
+}
+
+.navbar-default.navbar-shrink .navbar-nav > li > a:hover {
+    background-color: rgba(255,255,255,0.12);
+}
+
+/* Consistent section widths */
+
+#register > .container {
+    max-width: 1030px;
+}
+
+/* About section spacing */
+
+.workshop-description {
+    margin-bottom: 35px;
+}
+
+/* Contact section background */
+
+section#contact.workshop-contact {
+    background: #FFFFFF !important;
+}
+
+/* Mobile refinements */
+
+@media (max-width: 767px) {
+
+    .hero-title {
+        font-size: 30px;
+        letter-spacing: -0.6px;
+    }
+
+    .hero-tagline {
+        font-size: 16px;
+    }
+
+}
