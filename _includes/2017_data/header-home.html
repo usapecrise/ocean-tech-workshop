@@ -6,7 +6,9 @@
 
       <!-- Brand and toggle -->
       <div class="navbar-header page-scroll">
-        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+        <button type="button" class="navbar-toggle"
+                data-toggle="collapse"
+                data-target="#bs-example-navbar-collapse-1">
           <span class="sr-only">Toggle navigation</span>
           <span class="icon-bar"></span>
           <span class="icon-bar"></span>
@@ -15,7 +17,7 @@
 
         <!-- Invisible spacer for logo -->
         <a class="navbar-brand page-scroll"
-           href="/"
+           href="{{ '/' | relative_url }}"
            style="visibility:hidden; width:150px;">
           placeholder
         </a>
@@ -23,7 +25,8 @@
       </div>
 
       <!-- Nav links -->
-      <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+      <div class="collapse navbar-collapse"
+           id="bs-example-navbar-collapse-1">
         <ul class="nav navbar-nav navbar-right">
           <li><a class="page-scroll" href="#intro">About</a></li>
           <li><a class="page-scroll" href="#intro">Register</a></li>
@@ -36,10 +39,10 @@
 
   <!-- TOP LEFT EVENT LOGO -->
   <div style="
-      position:absolute;
-      top:42px;
-      left:70px;
-      z-index:10;
+    position:absolute;
+    top:42px;
+    left:70px;
+    z-index:10;
   ">
 
     <img
@@ -58,27 +61,71 @@
   <div class="container">
     <div class="intro-text">
 
+      <!-- WORKSHOP TITLE -->
       <div class="intro-heading">
-         Turning the Tide: Technology Solutions for Ocean Challenges
+        Turning the Tide: Technology Solutions for Ocean Challenges
       </div>
 
-      <div class="intro-lead-in" style="max-width:700px; margin:20px auto;">
-        Advancing Maritime Security,<br>Ocean Sustainability, and Economic Growth
+      <!-- TAGLINE -->
+      <div class="intro-lead-in"
+           style="max-width:700px; margin:20px auto;">
+        Advancing Maritime Security,<br>
+        Ocean Sustainability, and Economic Growth
       </div>
 
-      <div style="margin-bottom:25px; color:#d6e1ec;">
+      <!-- DATE AND LOCATION -->
+      <div style="
+        margin-bottom:25px;
+        color:#ffffff;
+      ">
         24 February 2027 • Nha Trang, Viet Nam
       </div>
 
-      <span class="btn btn-secondary"
-      style="margin-left:10px; cursor:default;">
-      Registration Coming Soon
-    </span>
+      <!-- HERO BUTTONS -->
+      <div style="
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        flex-wrap:wrap;
+        gap:18px;
+      ">
 
-        
-      <a href="#intro" class="page-scroll btn btn-secondary" style="margin-left:10px;">
-        View Details →
-      </a>
+        <!-- REGISTER BUTTON -->
+        <a href="#intro"
+           class="page-scroll btn btn-primary"
+           style="
+             background:#355f7c;
+             border:1px solid #355f7c;
+             border-radius:50px;
+             padding:15px 28px;
+             color:#ffffff;
+             font-size:18px;
+             font-weight:700;
+             text-transform:none;
+             text-decoration:none;
+           ">
+          Register &rarr;
+        </a>
+
+        <!-- CONTACT BUTTON -->
+        <a href="#contact"
+           class="page-scroll btn btn-primary"
+           style="
+             background:#355f7c;
+             border:1px solid #355f7c;
+             border-radius:50px;
+             padding:15px 28px;
+             color:#ffffff;
+             font-size:18px;
+             font-weight:700;
+             text-transform:none;
+             text-decoration:none;
+           ">
+          Contact Us &rarr;
+        </a>
+
+      </div>
+      <!-- END HERO BUTTONS -->
 
     </div>
   </div>
