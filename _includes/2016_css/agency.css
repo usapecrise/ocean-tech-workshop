@@ -634,16 +634,16 @@ body {
 
 /* BUTTON UPGRADE */
 .register-btn {
-    background-color: #2ea44f;
-    border-color: #2ea44f;
+    background-color: #355F7C;
+    border-color: #355F7C;
     border-radius: 6px;
     padding: 14px 32px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.08);
 }
 
 .register-btn:hover {
-    background-color: #279645;
-    border-color: #279645;
+    background-color: #2C4F68;
+    border-color: #2C4F68;
     transform: translateY(-1px);
 }
 
@@ -927,7 +927,7 @@ section#contact {
 }
 
 #backToTop:hover {
-    background: #355F7C;
+    background: #2C4F68;
 }
 
 #backToTop:focus-visible {
@@ -1304,9 +1304,11 @@ section {
 
 /* ===== NAV ALIGNMENT ===== */
 
-.navbar-collapse {
-    display: flex !important;
-    justify-content: flex-end !important;
+@media (min-width: 768px) {
+    .navbar-collapse {
+        display: flex !important;
+        justify-content: flex-end !important;
+    }
 }
 
 .navbar-nav {
@@ -1719,7 +1721,7 @@ button:focus-visible {
     font-family: 'Inter', Arial, sans-serif;
     font-size: 13px;
     font-weight: 500;
-    background: #EDF4F7;
+    background: #EDF3F8;
     color: var(--ocean-blue);
     border: 1px solid var(--border);
     border-radius: 6px;
