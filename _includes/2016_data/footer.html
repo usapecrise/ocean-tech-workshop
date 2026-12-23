@@ -1,19 +1,39 @@
-<footer>
+<footer class="workshop-footer">
 
-    <p class="footer-text">
-        © {{ 'now' | date: "%Y" }} US APEC-RISE Program
-        <span class="divider">·</span>
-        All rights reserved.
-    </p>
+  <div class="container">
 
-    <ul class="list-inline social-buttons">
-        {% for network in site.social %}
-        <li>
-            <a href="{{ network.url }}">
-                <i class="fa fa-{{ network.title }}"></i>
-            </a>
-        </li>
-        {% endfor %}
-    </ul>
+    <div class="workshop-footer-content">
+
+      <div class="footer-event">
+
+        <div class="footer-event-title">
+          Turning the Tide
+        </div>
+
+        <div class="footer-event-subtitle">
+          Technology Solutions for Ocean Challenges
+        </div>
+
+        <div class="footer-event-details">
+          24 February 2027 &nbsp;·&nbsp; Nha Trang, Viet Nam
+        </div>
+
+      </div>
+
+      <nav class="footer-navigation" aria-label="Footer navigation">
+
+        <a class="page-scroll" href="#intro">About</a>
+        <a class="page-scroll" href="#register">Register</a>
+        <a class="page-scroll" href="#contact">Contact</a>
+
+      </nav>
+
+    </div>
+
+    <div class="footer-bottom">
+      &copy; 2027 US APEC-RISE
+    </div>
+
+  </div>
 
 </footer>
