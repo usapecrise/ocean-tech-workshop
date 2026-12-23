@@ -894,19 +894,29 @@ section#contact {
   );
 }
 
+/* ==================================================
+   BACK TO TOP BUTTON
+   ================================================== */
+
 #backToTop {
     position: fixed;
-    right: 30px;
-    bottom: 30px;
-    width: 52px;
-    height: 52px;
-    background: #355f7c;
-    border-radius: 50%;
-    box-shadow: 0 8px 20px rgba(0,0,0,.18);
+    right: 24px;
+    bottom: 24px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+
+    background: #355F7C;
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(10,34,64,0.12);
 
     opacity: 0;
     pointer-events: none;
-    transition: opacity .25s ease, background-color .25s ease;
+    cursor: pointer;
+
+    transition: opacity 0.25s ease,
+                background-color 0.25s ease;
 
     z-index: 9999;
 }
@@ -917,7 +927,13 @@ section#contact {
 }
 
 #backToTop:hover {
-    background: #2c4f68;
+    background: #247C8C;
+}
+
+#backToTop:focus-visible {
+    outline: 2px solid #FFFFFF;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 5px #247C8C;
 }
 
 #backToTop::before {
@@ -926,13 +942,13 @@ section#contact {
     top: 50%;
     left: 50%;
 
-    width: 12px;
-    height: 12px;
+    width: 10px;
+    height: 10px;
 
-    border-top: 3px solid #fff;
-    border-right: 3px solid #fff;
+    border-top: 2px solid #FFFFFF;
+    border-right: 2px solid #FFFFFF;
 
-    transform: translate(-50%, -35%) rotate(-45deg);
+    transform: translate(-50%, -30%) rotate(-45deg);
 }
 
 .tag-row {
