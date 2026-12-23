@@ -2174,3 +2174,180 @@ section.workshop-about {
     }
 
 }
+
+/* ==================================================
+   WORKSHOP CONTACT SECTION
+   ================================================== */
+
+section.workshop-contact {
+    background: #FFFFFF;
+    padding: 75px 0;
+}
+
+/* Introductory text */
+
+.contact-description {
+    max-width: 680px;
+    margin: 16px auto 0;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #64748B;
+}
+
+/* Contact grid */
+
+.workshop-contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Contact cards */
+
+.workshop-contact-card {
+    background: #FFFFFF;
+    border: 1px solid #DCE5ED;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 4px 18px rgba(10,34,64,0.04);
+    text-align: left;
+}
+
+/* Card headers */
+
+.contact-card-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #DCE5ED;
+}
+
+.contact-category-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background: #EDF5F6;
+    color: #247C8C;
+    border-radius: 10px;
+    font-size: 21px;
+}
+
+.contact-card-header h3 {
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #0A2240;
+    margin: 0 0 5px;
+    text-transform: none;
+}
+
+.contact-card-header p {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #64748B;
+    margin: 0;
+}
+
+/* Individual contacts */
+
+.contact-person {
+    padding: 20px 0;
+    border-bottom: 1px solid #E6EDF3;
+}
+
+.contact-person:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.contact-person h4 {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #0A2240;
+    text-transform: none;
+    letter-spacing: 0;
+    margin: 0 0 4px;
+}
+
+/* Organization */
+
+.contact-affiliation {
+    font-size: 13px;
+    color: #64748B;
+    margin-bottom: 8px;
+}
+
+/* Email links */
+
+.contact-email {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 8px;
+    max-width: 100%;
+    font-size: 13px;
+    font-weight: 500;
+    color: #355F7C;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: color 0.2s ease;
+}
+
+.contact-email i {
+    font-size: 13px;
+    flex-shrink: 0;
+    color: #247C8C;
+}
+
+.contact-email:hover,
+.contact-email:focus {
+    color: #247C8C;
+    text-decoration: underline;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+
+    .workshop-contact-card {
+        padding: 22px;
+    }
+
+    .contact-card-header {
+        gap: 12px;
+    }
+
+    .contact-card-header h3 {
+        font-size: 15px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+    section.workshop-contact {
+        padding: 50px 0;
+    }
+
+    .workshop-contact-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .workshop-contact-card {
+        padding: 24px;
+    }
+
+    .contact-card-header h3 {
+        font-size: 16px;
+    }
+
+}
