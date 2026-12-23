@@ -2450,3 +2450,83 @@ section.workshop-contact {
     }
 
 }
+
+/* ==================================================
+   WORKSHOP FOOTER
+   ================================================== */
+
+footer.workshop-footer {
+    background-color: #0A2240;
+    color: #FFFFFF;
+    padding: 40px 0 20px;
+    text-align: left;
+}
+
+.workshop-footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 30px;
+}
+
+.footer-event-title {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.footer-event-subtitle {
+    font-size: 14px;
+    font-weight: 500;
+    color: #D6E5EF;
+    margin-bottom: 12px;
+}
+
+.footer-event-details {
+    font-size: 12px;
+    color: #A8BDCF;
+}
+
+.footer-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.footer-navigation a {
+    font-size: 13px;
+    font-weight: 500;
+    color: #D6E5EF;
+    text-decoration: none;
+}
+
+.footer-navigation a:hover,
+.footer-navigation a:focus {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 20px;
+    font-size: 11px;
+    color: #A8BDCF;
+}
+
+/* Mobile footer */
+
+@media (max-width: 767px) {
+
+    .workshop-footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+    }
+
+    .footer-navigation {
+        gap: 20px;
+    }
+
+}
