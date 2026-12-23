@@ -3110,3 +3110,60 @@ header::before {
     }
 
 }
+
+/* ==================================================
+   FINAL HERO AND NAVIGATION POLISH
+   ================================================== */
+
+/* Refine tagline readability */
+
+.hero-tagline {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+/* Desktop navigation refinements */
+
+@media (min-width: 768px) {
+
+    .workshop-navbar .navbar-brand {
+        height: 80px;
+    }
+
+    .workshop-navbar .navbar-brand img {
+        max-height: 66px;
+    }
+
+    .workshop-navbar .navbar-nav {
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+    .workshop-navbar .navbar-collapse {
+        height: 80px !important;
+        align-items: center;
+    }
+
+    header {
+        margin-top: 80px;
+        min-height: calc(100vh - 80px);
+    }
+
+    #intro,
+    #register,
+    #contact {
+        scroll-margin-top: 90px;
+    }
+
+}
+
+/* Preserve mobile tagline size */
+
+@media (max-width: 767px) {
+
+    .hero-tagline {
+        font-size: 16px;
+    }
+
+}
