@@ -1971,3 +1971,206 @@ header .intro-text.modern-hero {
     }
 
 }
+
+/* ==================================================
+   WORKSHOP ABOUT SECTION
+   ================================================== */
+
+section.workshop-about {
+    background: #FFFFFF;
+    padding: 75px 0;
+}
+
+/* Section headings */
+
+.workshop-section-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-eyebrow {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #247C8C;
+    margin-bottom: 12px;
+}
+
+.workshop-section-header .section-heading {
+    margin-bottom: 0;
+}
+
+/* Event information */
+
+.workshop-info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 1000px;
+    margin: 0 auto 40px;
+}
+
+.workshop-info-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 22px;
+    background: #F4F7FA;
+    border: 1px solid #DCE5ED;
+    border-radius: 12px;
+}
+
+.workshop-info-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    background: #E5EEF4;
+    border-radius: 10px;
+    color: #355F7C;
+    font-size: 20px;
+}
+
+.workshop-info-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #64748B;
+    margin-bottom: 4px;
+}
+
+.workshop-info-value {
+    font-size: 15px;
+    font-weight: 600;
+    color: #0A2240;
+}
+
+/* Workshop description */
+
+.workshop-description {
+    max-width: 900px;
+    margin: 0 auto 50px;
+    text-align: left;
+}
+
+.workshop-description p {
+    font-size: 16px;
+    line-height: 1.85;
+    color: #475569;
+    margin-bottom: 18px;
+}
+
+/* Key themes heading */
+
+.workshop-themes-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.workshop-themes-header h3 {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0;
+    color: #0A2240;
+}
+
+/* Key themes cards */
+
+.workshop-theme-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.workshop-theme-card {
+    background: #FFFFFF;
+    border: 1px solid #DCE5ED;
+    border-top: 3px solid #247C8C;
+    border-radius: 12px;
+    padding: 28px;
+    text-align: left;
+    box-shadow: 0 4px 18px rgba(10,34,64,0.04);
+}
+
+.workshop-theme-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background: #EDF5F6;
+    border-radius: 12px;
+    color: #247C8C;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.workshop-theme-card h4 {
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #0A2240;
+    margin: 0 0 12px;
+}
+
+.workshop-theme-card p {
+    font-size: 14px;
+    line-height: 1.75;
+    color: #64748B;
+    margin: 0;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+
+    .workshop-info-card {
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .workshop-theme-card {
+        padding: 22px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+    section.workshop-about {
+        padding: 50px 0;
+    }
+
+    .workshop-info-grid,
+    .workshop-theme-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .workshop-info-grid {
+        margin-bottom: 30px;
+    }
+
+    .workshop-description {
+        margin-bottom: 35px;
+    }
+
+    .workshop-description p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .workshop-theme-card {
+        padding: 24px;
+    }
+
+}
