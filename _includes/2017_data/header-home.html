@@ -4,18 +4,18 @@
   <nav class="navbar navbar-default navbar-default-color navbar-fixed-top">
     <div class="container">
 
-      <!-- Brand and toggle -->
       <div class="navbar-header page-scroll">
-        <button type="button" class="navbar-toggle"
+
+        <button type="button"
+                class="navbar-toggle"
                 data-toggle="collapse"
-                data-target="#bs-example-navbar-collapse-1">
-          <span class="sr-only">Toggle navigation</span>
+                data-target="#bs-example-navbar-collapse-1"
+                aria-label="Toggle navigation">
           <span class="icon-bar"></span>
           <span class="icon-bar"></span>
           <span class="icon-bar"></span>
         </button>
 
-        <!-- Invisible spacer for logo -->
         <a class="navbar-brand page-scroll"
            href="{{ '/' | relative_url }}"
            style="visibility:hidden; width:150px;">
@@ -24,110 +24,87 @@
 
       </div>
 
-      <!-- Nav links -->
       <div class="collapse navbar-collapse"
            id="bs-example-navbar-collapse-1">
+
         <ul class="nav navbar-nav navbar-right">
           <li><a class="page-scroll" href="#intro">About</a></li>
           <li><a class="page-scroll" href="#register">Register</a></li>
           <li><a class="page-scroll" href="#contact">Contact</a></li>
         </ul>
+
       </div>
 
     </div>
   </nav>
 
-  <!-- TOP LEFT EVENT LOGO -->
-  <div style="
-    position:absolute;
-    top:42px;
-    left:70px;
-    z-index:10;
-  ">
+  <!-- EVENT LOGOS -->
+  <div class="hero-logo">
 
     <img
       src="{{ '/css/2016_style/img/event-logo.png' | relative_url }}"
-      alt="Event Logo"
-      style="
-        width:250px;
-        max-width:25vw;
-        height:auto;
-      "
+      alt="Event Logos"
     >
 
   </div>
 
-  <!-- HERO -->
+  <!-- HERO CONTENT -->
   <div class="container">
-    <div class="intro-text">
+
+    <div class="intro-text modern-hero">
+
+      <!-- EVENT IDENTIFIER -->
+      <div class="hero-eyebrow">
+        APEC SOM1 &nbsp;·&nbsp; Viet Nam 2027
+      </div>
 
       <!-- WORKSHOP TITLE -->
-      <div class="intro-heading">
-        Turning the Tide: Technology Solutions for Ocean Challenges
-      </div>
+      <h1 class="hero-title">
+        Turning the Tide:
+        <span>Technology Solutions for Ocean Challenges</span>
+      </h1>
 
       <!-- TAGLINE -->
-      <div class="intro-lead-in"
-           style="max-width:700px; margin:20px auto;">
-        Advancing Maritime Security,<br>
-        Ocean Sustainability, and Economic Growth
+      <p class="hero-tagline">
+        Advancing Maritime Security, Ocean Sustainability,
+        <br class="hero-break">
+        and Economic Growth
+      </p>
+
+      <!-- EVENT DETAILS -->
+      <div class="hero-details">
+
+        <span>
+          <i class="fa fa-calendar" aria-hidden="true"></i>
+          24 February 2027
+        </span>
+
+        <span>
+          <i class="fa fa-map-marker" aria-hidden="true"></i>
+          Nha Trang, Viet Nam
+        </span>
+
       </div>
 
-      <!-- DATE AND LOCATION -->
-      <div style="
-        margin-bottom:25px;
-        color:#ffffff;
-      ">
-        24 February 2027 • Nha Trang, Viet Nam
-      </div>
+      <!-- ACTION BUTTONS -->
+      <div class="hero-actions">
 
-      <!-- HERO BUTTONS -->
-      <div style="
-        display:flex;
-        justify-content:center;
-        align-items:center;
-        flex-wrap:wrap;
-        gap:18px;
-      ">
-
-        <!-- REGISTER BUTTON -->
         <a href="#register"
-           class="page-scroll btn btn-primary"
-           style="
-             background:#355f7c;
-             border:1px solid #355f7c;
-             border-radius:50px;
-             padding:15px 28px;
-             color:#ffffff;
-             font-size:18px;
-             font-weight:700;
-             text-transform:none;
-             text-decoration:none;
-           ">
-          Register &rarr;
+           class="page-scroll hero-button hero-button-primary">
+          Register
+          <i class="fa fa-arrow-right" aria-hidden="true"></i>
         </a>
 
-        <!-- CONTACT BUTTON -->
         <a href="#intro"
-           class="page-scroll btn btn-primary"
-           style="
-             background:#355f7c;
-             border:1px solid #355f7c;
-             border-radius:50px;
-             padding:15px 28px;
-             color:#ffffff;
-             font-size:18px;
-             font-weight:700;
-             text-transform:none;
-             text-decoration:none;
-           ">
-          View Details &rarr;
+           class="page-scroll hero-button hero-button-secondary">
+          View Details
+          <i class="fa fa-arrow-right" aria-hidden="true"></i>
         </a>
 
       </div>
-      <!-- END HERO BUTTONS -->
 
     </div>
+
   </div>
 
 </header>
