@@ -927,13 +927,13 @@ section#contact {
 }
 
 #backToTop:hover {
-    background: #247C8C;
+    background: #355F7C;
 }
 
 #backToTop:focus-visible {
     outline: 2px solid #FFFFFF;
     outline-offset: 2px;
-    box-shadow: 0 0 0 5px #247C8C;
+    box-shadow: 0 0 0 5px #355F7C;
 }
 
 #backToTop::before {
@@ -1558,7 +1558,7 @@ section {
 :root {
     --navy: #0A2240;
     --ocean-blue: #355F7C;
-    --teal: #247C8C;
+    --teal: #355F7C;
     --background: #F4F7FA;
     --surface: #FFFFFF;
     --border: #DCE5ED;
@@ -2010,7 +2010,7 @@ section.workshop-about {
     font-weight: 700;
     letter-spacing: 2px;
     text-transform: uppercase;
-    color: #247C8C;
+    color: #355F7C;
     margin-bottom: 12px;
 }
 
@@ -2108,7 +2108,7 @@ section.workshop-about {
 .workshop-theme-card {
     background: #FFFFFF;
     border: 1px solid #DCE5ED;
-    border-top: 3px solid #247C8C;
+    border-top: 3px solid #355F7C;
     border-radius: 12px;
     padding: 28px;
     text-align: left;
@@ -2121,9 +2121,9 @@ section.workshop-about {
     justify-content: center;
     width: 50px;
     height: 50px;
-    background: #EDF5F6;
+    background: #EDF3F8;
     border-radius: 12px;
-    color: #247C8C;
+    color: #355F7C;
     font-size: 23px;
     margin-bottom: 20px;
 }
@@ -2248,8 +2248,8 @@ section.workshop-contact {
     width: 48px;
     height: 48px;
     flex-shrink: 0;
-    background: #EDF5F6;
-    color: #247C8C;
+    background: #EDF3F8;
+    color: #355F7C;
     border-radius: 10px;
     font-size: 21px;
 }
@@ -2318,12 +2318,12 @@ section.workshop-contact {
 .contact-email i {
     font-size: 13px;
     flex-shrink: 0;
-    color: #247C8C;
+    color: #355F7C;
 }
 
 .contact-email:hover,
 .contact-email:focus {
-    color: #247C8C;
+    color: #355F7C;
     text-decoration: underline;
 }
 
@@ -2676,8 +2676,8 @@ section.workshop-registration {
 /* Nomination deadline */
 
 .nomination-deadline {
-    background: #EDF5F6;
-    border-left: 4px solid #247C8C;
+    background: #EDF3F8;
+    border-left: 4px solid #355F7C;
     border-radius: 8px;
     padding: 22px;
     margin-bottom: 25px;
@@ -2691,7 +2691,7 @@ section.workshop-registration {
     font-weight: 700;
     letter-spacing: 1px;
     text-transform: uppercase;
-    color: #247C8C;
+    color: #355F7C;
     margin-bottom: 8px;
 }
 
@@ -2711,7 +2711,7 @@ section.workshop-registration {
 }
 
 .registration-help > i {
-    color: #247C8C;
+    color: #355F7C;
     font-size: 16px;
     margin-top: 4px;
 }
@@ -3008,8 +3008,8 @@ header .intro-text.modern-hero {
 .navbar-default.workshop-navbar .navbar-nav > li > a:hover,
 .navbar-default.workshop-navbar .navbar-nav > li > a:focus,
 .navbar-default.workshop-navbar .navbar-nav > .active > a {
-    background: #EDF5F6;
-    color: #247C8C !important;
+    background: #EDF3F8;
+    color: #355F7C !important;
     border: none;
 }
 
