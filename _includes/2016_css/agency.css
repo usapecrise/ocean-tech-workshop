@@ -1749,3 +1749,225 @@ footer {
     }
 
 }
+
+/* ==================================================
+   MODERN HOMEPAGE HERO
+   ================================================== */
+
+header {
+    position: relative;
+    isolation: isolate;
+    background-position: center center;
+    background-size: cover;
+}
+
+/* Background overlay */
+
+header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(5, 20, 38, 0.48);
+    z-index: -1;
+}
+
+/* Event logos */
+
+.hero-logo {
+    position: absolute;
+    top: 42px;
+    left: 5%;
+    z-index: 10;
+}
+
+.hero-logo img {
+    width: 250px;
+    max-width: 25vw;
+    height: auto;
+}
+
+/* Hero content */
+
+header .intro-text.modern-hero {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 210px 20px 125px;
+    text-align: center;
+}
+
+/* Event identifier */
+
+.hero-eyebrow {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #D6E5EF;
+    margin-bottom: 25px;
+}
+
+/* Workshop title */
+
+.hero-title {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: clamp(34px, 4.5vw, 58px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -1.8px;
+    color: #FFFFFF;
+    text-transform: none;
+    margin: 0 auto 25px;
+    max-width: 950px;
+}
+
+.hero-title span {
+    display: block;
+}
+
+/* Tagline */
+
+.hero-tagline {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: clamp(17px, 2vw, 21px);
+    font-weight: 400;
+    line-height: 1.6;
+    color: #E2EBF2;
+    max-width: 780px;
+    margin: 0 auto 30px;
+}
+
+/* Date and location */
+
+.hero-details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #FFFFFF;
+    margin-bottom: 32px;
+}
+
+.hero-details span {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.hero-details i {
+    color: #C5DCE8;
+    font-size: 17px;
+}
+
+/* Hero buttons */
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.hero-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    min-width: 170px;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease,
+                border-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+/* Primary button */
+
+.hero-button-primary {
+    background: #FFFFFF;
+    border: 1px solid #FFFFFF;
+    color: #0A2240;
+}
+
+.hero-button-primary:hover,
+.hero-button-primary:focus {
+    background: #E2EBF2;
+    border-color: #E2EBF2;
+    color: #0A2240;
+    text-decoration: none;
+}
+
+/* Secondary button */
+
+.hero-button-secondary {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.65);
+    color: #FFFFFF;
+}
+
+.hero-button-secondary:hover,
+.hero-button-secondary:focus {
+    background: rgba(255,255,255,0.18);
+    border-color: #FFFFFF;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+/* Mobile layout */
+
+@media (max-width: 767px) {
+
+    .hero-logo {
+        top: 75px;
+        left: 20px;
+    }
+
+    .hero-logo img {
+        width: 180px;
+        max-width: 55vw;
+    }
+
+    header .intro-text.modern-hero {
+        padding: 185px 15px 75px;
+    }
+
+    .hero-eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        margin-bottom: 20px;
+    }
+
+    .hero-title {
+        font-size: 32px;
+        letter-spacing: -0.8px;
+    }
+
+    .hero-tagline {
+        font-size: 16px;
+    }
+
+    .hero-break {
+        display: none;
+    }
+
+    .hero-details {
+        flex-direction: column;
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .hero-button {
+        min-width: 145px;
+        padding: 13px 18px;
+        font-size: 14px;
+    }
+
+}
