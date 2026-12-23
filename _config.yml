@@ -1,0 +1,25 @@
+title: "APEC Alliance for Supply Chain Connectivity Regional Roundtable"
+
+description: >
+  Advancing Supply Chain Traceability, Customs Efficiency, and Resilience
+
+baseurl: "/A2C2-Roundtable"
+url: "https://usapecrise.github.io"
+
+markdown: kramdown
+
+logo: "/css/2016_style/img/icon-large.png"
+
+social: []
+
+google_site_verification: googleXXXXXXXXXXXXXXXX.html
+
+include:
+  - _2016_pages
+  - _2017_pages
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+permalink: pretty
